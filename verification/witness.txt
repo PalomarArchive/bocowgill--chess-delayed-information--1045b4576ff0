@@ -1,0 +1,7 @@
+PASS both two-move plans and both one-bit three-move plans
+PASS the two positive e-pawn uniqueness witnesses
+PASS explicit diagonal counterexample to the unrestricted three-move list
+PASS all 23 fixed-list certificates (full move intersections, 4457 retained branches)
+PASS three-queen-offer gate across all 20 Black first replies, 354 common second replies, two survivors [('e7e6', 'd8e7'), ('e7e6', 'd8f6')]
+PASS 16 queen grids and 48 reflected detour identities
+PASS 21 delayed certificates (17340 pair-refutation nodes) and the two exceptional e-pawn gates

@@ -1,0 +1,7 @@
+⚠ [9047/9048] Built Challenge (2.2s)
+warning: Challenge.lean:671:8: declaration uses `sorry`
+warning: Challenge.lean:680:8: declaration uses `sorry`
+warning: Challenge.lean:687:8: declaration uses `sorry`
+warning: Challenge.lean:692:8: declaration uses `sorry`
+warning: Challenge.lean:699:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).

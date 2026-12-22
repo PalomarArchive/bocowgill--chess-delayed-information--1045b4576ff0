@@ -1,0 +1,9 @@
+Chess under delayed information: sharp opening limits and a nonloss theorem
+Copyright 2026 Bo Cowgill
+
+Distributed under Apache-2.0. ChessPerfectPlay/Chess5154/Frozen.lean
+and the extracted board and game definitions in Challenge.lean preserve
+the Formal Conjectures Authors' copyright notice. This package uses the
+pinned W007 research sources with Lean 4.35 compatibility changes.
+Related work on delayed control, premove mating and chess variants is
+credited in novelty-audit.md.

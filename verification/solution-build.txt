@@ -1,0 +1,4 @@
+✔ [9247/9250] Built ChessPerfectPlay.Chess5154.DelayStatements (2.0s)
+✔ [9248/9250] Built ChessPerfectPlay.Chess5154.DelayPublication (2.2s)
+✔ [9249/9250] Built Solution (1.0s)
+Build completed successfully (9250 jobs).

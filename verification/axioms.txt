@@ -1,0 +1,6 @@
+PASS 202 modules, 17779 constants including 9945 theorem constants, dependencies #[propext, Classical.choice, Quot.sound]
+'Chess.DelayedInformation.fixed_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.DelayedInformation.lag_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.DelayedInformation.one_bit_plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.DelayedInformation.unique_after_e_pawn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.DelayedInformation.delayed_nonloss' depends on axioms: [propext, Classical.choice, Quot.sound]

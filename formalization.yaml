@@ -1,0 +1,206 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: 'Chess under delayed information: sharp opening limits and a nonloss theorem'
+  description: >
+    From the usual orthodox chess initial array, the exact maximum number
+    of universally legal Black replies is two with a fixed move list and
+    three with one-round delayed observation. The same maxima hold for
+    White after a freely chosen legal opening move. One binary observation
+    of the first opposing move suffices for three responses. After an observed
+    1.e3 or 1.e4, the only legal three-reply Black list is e6, Qe7, Kd8.
+    A separate full-history theorem gives one White strategy beginning 1.e3
+    that avoids losing against every legal Black strategy that may observe
+    1.e3 before its first reply but commits its second and third replies before
+    seeing the respective White moves, and thereafter has full information.
+    This opponent class is nonempty and the constraint forces 1...e6.
+  authors:
+  - Bo Cowgill
+  responsible_maintainers:
+  - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - cs.GT
+  - cs.LO
+  - cs.DM
+  - econ.TH
+  msc2020:
+  - 91A46
+  - 91A05
+  - 91A43
+  - 91A50
+  - 68Q60
+  - 05C57
+sources:
+- title: 'Chess under delayed information: sharp opening limits and a nonloss theorem'
+  authors:
+  - Bo Cowgill
+  type: original-proof
+  relationship: other
+  location: research-note.md and pinned W007 modules in source-provenance.json
+  note: Exact opening commitment bounds and full-game nonloss for a nonempty
+    restricted opponent class, with two standalone presentation wrappers.
+- title: In the endgame KQ vs K, can you premove your way to checkmate?
+  authors:
+  - Dag Oskar Madsen
+  type: web post
+  relationship: background
+  id: https://chess.stackexchange.com/questions/15241/in-the-endgame-kq-vs-k-can-you-premove-your-way-to-checkmate
+  location: Question, first comments and answers, August–September 2016
+  note: Earlier explicit distinction between fixed full lists and delayed next-move choices;
+    examples of fixed mating plans, including posts by Noam D. Elkies.
+- title: Is it possible to force a checkmate with only premoves in king + rook vs king?
+  authors:
+  - Inertial Ignorance
+  type: web post
+  relationship: background
+  id: https://chess.stackexchange.com/questions/47257/is-it-possible-to-force-a-checkmate-with-only-premoves-in-king-rook-vs-king
+  location: Question and clarification, August 2025; answer by D M, December 2025
+  note: Prior adversarial universally legal premove condition in chess endgames.
+- title: Indecision and delays are the parents of failure—taming them algorithmically by synthesizing delay-resilient control
+  authors:
+  - Mingshuai Chen
+  - Martin Fränzle
+  - Yangjia Li
+  - Peter N. Mosaad
+  - Naijun Zhan
+  id: https://doi.org/10.1007/s00236-020-00374-7
+  type: paper
+  relationship: background
+  location: Game model and safety objectives
+  note: General delayed-control games and strategy synthesis.
+- title: 'Strategies Resilient to Delay: Games under Delayed Control vs. Delay Games'
+  authors:
+  - Martin Fränzle
+  - Sarah Winter
+  - Martin Zimmermann
+  id: https://arxiv.org/abs/2310.01010
+  type: paper
+  relationship: background
+  location: Game models and sure-winning strategy reductions, 2023
+  note: Established delayed-game models and relationship to games with lookahead.
+- title: Stochastic games with information lag
+  authors:
+  - Yehuda Levy
+  id: https://eprints.gla.ac.uk/129893/
+  type: paper
+  relationship: background
+  location: Main results, Games and Economic Behavior 74(1), 2012
+  note: Delayed observation and preservation of payoff guarantees in stochastic games.
+- title: A game-theoretic chess puzzle — Proof verification
+  authors:
+  - PkT
+  id: https://math.stackexchange.com/questions/3107055/a-game-theoretic-chess-puzzle-proof-verification
+  type: web post
+  relationship: background
+  location: Original puzzle and proof attempt, 2019
+  note: Related restricted opening and symmetry argument for White nonloss.
+- title: FIDE Laws of Chess (2023)
+  authors:
+  - FIDE
+  id: https://handbook.fide.com/chapter/E012023
+  type: rules
+  relationship: background
+  location: Articles 3, 5, 9.2, 9.3 and 9.6
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/pull/5216
+  relationship: builds-on
+  note: Chess definitions extracted at revision a570f2e4e3d46b70799ce468c28a3bb333984a13,
+    with original statement comparison at 5ebc781ab34b862f202b996b41ee51fa8b4a2c1e.
+- id: urn:sha256:e012ebbd12f246ea85333bbeed6fef4a44e76593ef843d694d640efb60fe1fec
+  relationship: adapts
+  note: Earlier W007 chess-perfect-play development identified by its preserved source
+    inventory hash. This standalone package ports 200 pinned Lean modules, including
+    general rules, board and history arguments and the delay certificates. Of these,
+    109 ports reuse byte-identical source versions from chess-lost-wins and four
+    from gardner-defense-correction. Two new exact presentation modules supply the
+    public definitions and targets. See source-provenance.json.
+status:
+  scope: >
+    Pure deterministic strategies over the pinned history-aware chess model.
+    The fixed and delayed horizons quantify over legal board plies, omit draw
+    adjudication, and count replies after opposing moves. The opponent having
+    no legal board move ends a commitment test. White's unrestricted first move
+    precedes its own test. The one-bit witness concerns one observation about
+    the first opposing move. The nonloss theorem uses the actual history and
+    legal strategies; Black sees 1.e3 before its first reply, then chooses one
+    second reply across all White second moves and one third reply for each
+    observed White second move across all possible White third moves. No
+    subsequent information restriction applies. The theorem is existential
+    and gives no efficient procedure to find the safe White slide or continuation.
+    The value of unrestricted chess remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Chess.DelayedInformation.fixed_limits
+    file: ChessPerfectPlay/Chess5154/DelayPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.DelayedInformation.lag_limits
+    file: ChessPerfectPlay/Chess5154/DelayPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.DelayedInformation.one_bit_plans
+    file: ChessPerfectPlay/Chess5154/DelayPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.DelayedInformation.unique_after_e_pawn
+    file: ChessPerfectPlay/Chess5154/DelayPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.DelayedInformation.delayed_nonloss
+    file: ChessPerfectPlay/Chess5154/DelayPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Codex was used to formalize the result, assemble exact statements,
+      port the proof modules and independently replay the board certificates.
+  notes: See the source hashes and verification report.
+fidelity:
+  divergences: 200 pinned W007 modules with Lean 4.35 compatibility changes
+    and two presentation wrappers. Earlier source ports are reused where
+    byte-identical to the pinned predecessor port and verified originally.
+    The extracted Challenge exposes the exact theorem statements and definitions.
+    Source hash and port mapping are in source-provenance.json.
+review:
+  status: self-assessed
+  reviewers:
+  - OpenAI Codex (local self-assessment)
+  notes: The proposed standalone result awaits separate author review and
+    authorization for publication and registry submission.
+acknowledgements: We credit the earlier chess premove discussions, the delayed-control
+  game literature, and the Formal Conjectures, Lean and Mathlib contributors.

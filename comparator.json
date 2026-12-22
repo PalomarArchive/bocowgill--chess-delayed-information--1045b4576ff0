@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Chess.DelayedInformation.fixed_limits",
+    "Chess.DelayedInformation.lag_limits",
+    "Chess.DelayedInformation.one_bit_plans",
+    "Chess.DelayedInformation.unique_after_e_pawn",
+    "Chess.DelayedInformation.delayed_nonloss"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

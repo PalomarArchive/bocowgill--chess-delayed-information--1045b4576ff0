@@ -1,0 +1,6 @@
+PASS arxiv taxonomy codes: math.CO, cs.GT, cs.LO, cs.DM, econ.TH
+PASS msc2020 taxonomy codes: 91A46, 91A05, 91A43, 91A50, 68Q60, 05C57
+PASS metadata against schema v0.4
+Schema SHA-256: d046400f3cbf235aa233bbb79817b6978fbbfbe53466953481546b3efde5a155
+PASS five target records, source paths and exact axiom metadata
+Review status: self-assessed
