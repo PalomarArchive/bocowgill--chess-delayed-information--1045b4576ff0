@@ -197,10 +197,12 @@ fidelity:
     The extracted Challenge exposes the exact theorem statements and definitions.
     Source hash and port mapping are in source-provenance.json.
 review:
-  status: self-assessed
+  status: author-reviewed
   reviewers:
+  - Bo Cowgill (responsible author and maintainer)
   - OpenAI Codex (local self-assessment)
-  notes: The proposed standalone result awaits separate author review and
-    authorization for publication and registry submission.
+  notes: Bo Cowgill confirmed review of the delayed-information chess theorem
+    and responsibility as author and maintainer. This author review covers
+    the exact standalone result and its stated scope.
 acknowledgements: We credit the earlier chess premove discussions, the delayed-control
   game literature, and the Formal Conjectures, Lean and Mathlib contributors.

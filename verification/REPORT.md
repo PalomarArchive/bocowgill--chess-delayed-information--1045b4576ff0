@@ -1,9 +1,10 @@
 # Standalone verification report
 
-Prepared 2026-12-21–22 for the proposed standalone repository
-`bocowgill/chess-delayed-information`. This is the local self-assessed
-package for author review. The author-reviewed metadata, public repository,
-and hosted Palomar preflight and verification remain pending.
+Prepared 2026-12-21–22 for the standalone repository
+`bocowgill/chess-delayed-information`. Bo Cowgill confirmed review of the
+result and responsibility as author and maintainer, and authorized public
+GitHub publication. Metadata is author-reviewed. Hosted Palomar preflight
+and verification remain pending.
 
 ## Exact results
 

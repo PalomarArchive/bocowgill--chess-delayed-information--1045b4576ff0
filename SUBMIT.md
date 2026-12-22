@@ -1,15 +1,16 @@
 # Preparing a pinned registry entry
 
-Suggested public repository `bocowgill/chess-delayed-information`.
+Public repository `bocowgill/chess-delayed-information`.
 Registry title **Chess under delayed information: sharp opening limits and a nonloss theorem**.
 The Comparator configuration is `comparator.json`.
 
-1. Review the [exact Challenge](Challenge.lean), [research note](research-note.md),
-   [novelty audit](novelty-audit.md) and [verification report](verification/REPORT.md).
-   Confirm the responsible author/maintainer relationship and author review
-   for this distinct result before changing the review metadata.
-2. Obtain authorization for publishing the curated repository on GitHub.
-   Preserve the proof manifest and exclude build caches and private state.
+1. The author confirmed review of this distinct result and responsibility
+   as author and maintainer. See the [exact Challenge](Challenge.lean),
+   [research note](research-note.md), [novelty audit](novelty-audit.md)
+   and [verification report](verification/REPORT.md).
+2. The author authorized publication of the curated standalone source on
+   GitHub. Preserve the proof manifest and exclude build caches and private
+   state. Palomar submission requires separate authorization.
 3. Check the current [contribution policy](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md),
    [toolchain requirements](https://raw.githubusercontent.com/PalomarRegistry/PalomarSubmission/main/toolchains.json)
    and [agent protocol](https://submit.palomar-registry.org/llms.txt).
@@ -28,5 +29,6 @@ The Comparator configuration is `comparator.json`.
    Keep private credentials and private review artifacts out of the
    public repository.
 
-The package is prepared locally. GitHub publication and Palomar intake
-remain pending authorization.
+The complete local proof and metadata checks are recorded in
+[verification/REPORT.md](verification/REPORT.md). Palomar intake
+authorization remains pending.
